@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+via_ir = true
+optimizer = true
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+
+rpc_endpoints={ eth ="https://eth-sepolia.g.alchemy.com/v2/tGZfd2WDMJHktS6sqghSfN876MvWSN52",arb = "https://arb-sepolia.g.alchemy.com/v2/tGZfd2WDMJHktS6sqghSfN876MvWSN52"}
+
+remappings=[
+    "src/=src/",
+    "lib/=lib/",
+    "script/=script/",
+    "test/=test/",
+    "forge-std/=lib/forge-std/src/",
+    "@openzeppelin/contracts=lib/openzeppelin-contracts/contracts",
+] 
