@@ -40,5 +40,6 @@ contract BridgeTokensScript is Script {
         IERC20(linktokenaddress).approve(routerAddress, ccipFee);
         IERC20(tokentosend).approve(routerAddress, amountToBridge);
         IRouterClient(routerAddress).ccipSend(destinationChainSelector, message);
+        vm.stopBroadcast();
     }
 }

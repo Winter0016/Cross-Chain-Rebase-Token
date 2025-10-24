@@ -14,8 +14,6 @@ contract RebaseTokenPool is TokenPool {
     /// @notice burns the tokens on the source chain
     function lockOrBurn(Pool.LockOrBurnInV1 calldata lockOrBurnIn)
         external
-        virtual
-        override
         returns (Pool.LockOrBurnOutV1 memory lockOrBurnOut)
     {
         _validateLockOrBurn(lockOrBurnIn);
